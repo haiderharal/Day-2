@@ -1,0 +1,39 @@
+body {
+
+    background-color: brown;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+ul li {
+
+    color: lime;
+    list-style-type: disc;
+
+}
+
+ul li ul li {
+
+    color: white;
+    list-style-type: square;
+
+}
+
+h2 {
+
+    color: yellow;
+
+}
+
+ol li {
+
+    color: burlywood;
+
+}
+
+ol li ol li {
+
+    color: black;
+    list-style-type: lower-alpha;
+
+}

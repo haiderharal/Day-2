@@ -1,0 +1,40 @@
+body {
+
+    background-color: #282828;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+td {
+
+    color: white;
+    padding: 10px;
+    border: 2px solid red;
+    text-align: center;
+    background-color: black;
+
+}
+
+th {
+
+    color: navy;
+    padding: 15px;
+    border: 2px solid blue;
+    background-color: white;
+
+}
+
+* {
+
+    margin: 0 auto;
+
+}
+
+caption {
+
+    color: yellow;
+    font-size: x-large;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+
+}
